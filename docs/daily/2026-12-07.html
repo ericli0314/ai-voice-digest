@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI語音 &amp; Agent 趨勢 | 2026-12-07</title>
+    <style>
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', sans-serif;
+               background: #f0f2f5; color: #333; line-height: 1.6; }
+        a { color: inherit; }
+        .header { background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+                  color: white; padding: 2.5rem 1.5rem; text-align: center; }
+        .header h1 { font-size: 1.7rem; margin-bottom: 0.4rem; }
+        .header .sub { opacity: 0.65; font-size: 0.9rem; }
+        .container { max-width: 860px; margin: 2rem auto; padding: 0 1rem; }
+    
+        
+        /* toolbar */
+        .toolbar { display:flex; align-items:center; gap:0.6rem;
+                   margin-bottom:1rem; flex-wrap:wrap; }
+        .filter-btn { border:1.5px solid #d1d5db; background:white; border-radius:20px;
+                      padding:5px 14px; font-size:0.82rem; cursor:pointer;
+                      transition:all 0.15s; color:#555; }
+        .filter-btn.active { background:#6366f1; border-color:#6366f1;
+                             color:white; font-weight:600; }
+        #sync-status { margin-left:auto; font-size:0.78rem; font-weight:500;
+                       transition:color 0.3s; }
+        /* cards */
+        .card { background:white; border-radius:12px; padding:1.2rem;
+                margin-bottom:0.8rem; box-shadow:0 2px 8px rgba(0,0,0,0.06);
+                transition:transform 0.15s, box-shadow 0.15s, border-color 0.2s;
+                border-left:4px solid transparent; }
+        .card:hover { transform:translateY(-2px); box-shadow:0 4px 14px rgba(0,0,0,0.1); }
+        .card.is-fav { border-left-color:#f59e0b; }
+        .card-header { display:flex; align-items:flex-start; gap:0.5rem; }
+        .card-body { flex:1; min-width:0; }
+        .meta { font-size:0.72rem; color:#aaa; text-transform:uppercase;
+                letter-spacing:0.5px; margin-bottom:0.3rem; }
+        .card h3 { font-size:0.97rem; font-weight:600; margin-bottom:0.3rem; }
+        .card h3 a { text-decoration:none; color:#1e1b4b; }
+        .card h3 a:hover { color:#6366f1; text-decoration:underline; }
+        .ai-sum { font-size:0.87rem; color:#555; background:#f5f3ff;
+                  padding:0.7rem 0.9rem; border-radius:6px; margin:0.5rem 0; }
+        .pub { font-size:0.72rem; color:#bbb; margin-top:0.3rem; }
+        /* action buttons */
+        .card-actions { display:flex; flex-direction:column; gap:0.3rem;
+                        flex-shrink:0; }
+        .btn-star, .btn-note-toggle { border:none; background:transparent;
+                       cursor:pointer; font-size:1.1rem; padding:2px 4px;
+                       border-radius:6px; transition:transform 0.1s;
+                       line-height:1; }
+        .btn-star:hover, .btn-note-toggle:hover { transform:scale(1.2); }
+        .note-badge { font-size:0.6rem; background:#6366f1; color:white;
+                      border-radius:4px; padding:1px 4px; vertical-align:top;
+                      margin-left:2px; }
+        /* notes area */
+        .note-area { margin-top:0.8rem; display:none; }
+        .note-label { font-size:0.72rem; color:#6366f1; font-weight:600;
+                      margin-bottom:0.3rem; text-transform:uppercase;
+                      letter-spacing:0.5px; }
+        .note-text { width:100%; min-height:80px; border:1.5px solid #e0e0ff;
+                     border-radius:8px; padding:0.6rem 0.8rem; font-size:0.88rem;
+                     font-family:inherit; resize:vertical; color:#333;
+                     line-height:1.6; outline:none; }
+        .note-text:focus { border-color:#6366f1;
+                           box-shadow:0 0 0 3px rgba(99,102,241,0.12); }
+        /* digest box */
+        .digest-box { background:white; border-radius:12px; padding:1.5rem;
+                      margin-bottom:1.4rem; border-left:5px solid #6366f1;
+                      box-shadow:0 2px 10px rgba(0,0,0,0.07); }
+        .digest-box h2 { font-size:0.82rem; text-transform:uppercase;
+                         letter-spacing:1px; color:#6366f1; margin-bottom:0.8rem; }
+        .digest-box p { color:#444; font-size:0.95rem; line-height:1.9; }
+        .count { color:#888; font-size:0.85rem; margin-bottom:0.8rem; }
+        .back { display:inline-block; margin-top:1rem; color:#a5b4fc;
+                text-decoration:none; font-size:0.85rem; }
+        .back:hover { text-decoration:underline; }
+    
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🎙️ AI語音 &amp; Agent 每日趨勢</h1>
+        <div class="sub">2026-12-07</div>
+        <a href="../index.html" class="back">← 返回總覽</a>
+    </div>
+    <div class="container">
+        <div class="digest-box">
+            <h2>📋 今日趨勢摘要</h2>
+            <p>今日最關鍵的發展，是語音AI正從單點問答邁向「可編排的多代理協作」：IBM與ElevenLabs將語音整合進AI agent調度平台，AWS則提出「Agentic CCaaS」新類別並推出結合Connect與Bedrock的語音代理方案，微軟Contact Center Intelligence亦正式全面開放。這意味語音互動正成為企業調度多個AI代理的操作介面，部署門檻顯著降低。
+
+值得關注的趨勢有三：一是多語言與無摩擦體驗，Sierra以即時語言切換取代傳統選單；二是垂直場景深化，新韓銀行將語音機器人延伸至退休金諮詢、Mayo Clinic用於術前病史蒐集，顯示語音代理正嵌入高監管、高價值的專業流程；三是規模化後的治理問題浮現，SuperDial著手防堵AI機器人互撥浪費資源，丹佛市議會否決311語音機器人案，南韓客服中心則出現員工監控壓力與倦怠。
+
+對AI客服／UCC／CCaaS產業的潛在影響：平台競爭焦點將從單一語音辨識轉向代理編排、多通路整合與人機協作設計；廠商須同步投資透明度與問責機制，否則公部門與勞工信任將成為採用瓶頸。資本面Color獲1,250萬美元種子輪、中小旅宿營收成長34%的案例，則佐證語音代理商業化已進入加速期。</p>
+        </div>
+
+        <div class="toolbar">
+            <button class="filter-btn active" data-filter="all"
+                    onclick="setFilter('all')">全部文章</button>
+            <button class="filter-btn" data-filter="fav"
+                    onclick="setFilter('fav')">⭐ 我的最愛<span id="fav-count"></span></button>
+            <span id="sync-status"></span>
+        </div>
+
+        <div class="count">今日共收錄 30 篇相關文章</div>
+        
+        <div class="card" data-id="833897c41f">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · Voice AI</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNZkw0YURidDBudzJUVTJuZGVwWGNXcTNneXZ1RkRxSzNxQW1Qcmk0VV9IQXNVUFYyWGZiXzVKNUhsSnpZQVlTOUcyc0hZRVR2YlN1bXpJbmYyb0JQZzg5am03bV9ZWnYtb245NkF6aVhEcWwyY1Zpblc1X05MTDZIcWtIX1FQZUFWZDBrNGd3S1dibFV2TVNzb3YyVHoyTFRvcEx3?oc=5" target="_blank" rel="noopener noreferrer">Sierra Eliminates Language Menus With Real-Time Voice AI Switching - The Futurum Group</a>
+                    </h3>
+                    <p class="ai-sum">Sierra 推出即時語音 AI 語言切換功能，消除傳統語言選單，讓用戶能以自然對話無縫切換語言。此舉提升了 AI 客服的互動體驗與可及性，對 Voice AI 與 AI Agent 產業樹立了多語言服務的新標竿，推動更直覺、無摩擦的客戶服務模式。</p>
+                    <div class="pub">Mon, 07 Dec 2026 12:14:32 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="a50559fa77">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · Voice AI</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUWlWTzllSVh0LTZJdFMzdHFlTGVpSTZVTFN1TjJqZzM5TUNNVzBVVUJZYzRGNTVXZEI2czRackFvWE9uSFlNS1dJS1VWVW5RSFYwQUV3ak94VGR6eXlKdGR3RTVPaXBvbFZ5NTVESTNVSlR4bVpNMXZiMG1KTWtILVNXbXBZRlBkaEtj?oc=5" target="_blank" rel="noopener noreferrer">Exclusive: Color launches voice AI assistant with $12.5M seed - Axios</a>
+                    </h3>
+                    <p class="ai-sum">Color 推出語音 AI 助理並獲得 1,250 萬美元種子輪融資，顯示資本市場持續看好語音 AI 與 AI Agent 的商業化潛力。此舉加劇 AI 客服與語音助理市場競爭，推動產業加速落地與差異化發展。</p>
+                    <div class="pub">Mon, 07 Dec 2026 14:19:12 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="0723276ab4">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · Voice AI</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPM25OV1pCc296eDlmcHpPVXg2RTZTeGVqZDRVd3dvRndaR0k5Z0d2S0lWSVZITDAzQUtrV2dzbTlyMmNSVVBFbmI1dUVjYmNSU2VSRXFwNTJDX0xZTzdFUEI0Z3ZmU1lia1huS2Ixb3k4Rk52ZDF3b3VyN2NNQTJWaFlqb0xPNDJMSkZGWWpUS1R5YzA2cTYwZ0ZySFRqM0Q1SFlwNTd1TWdjWWdTdkxsMjJQbWZ3S0E?oc=5" target="_blank" rel="noopener noreferrer">How a Family-Run RV Park Grew Revenue 34% With Dextr AI's Voice Agent - Hospitality Net</a>
+                    </h3>
+                    <p class="ai-sum">此案例顯示Voice AI語音代理能為中小型旅宿業者帶來顯著營收成長（34%），證明AI客服在預訂接待場景具備實際商業價值。對Voice AI與AI Agent產業而言，這是中小企業市場可行性的有力佐證，有助加速語音代理在旅宿及服務業的採用。</p>
+                    <div class="pub">Mon, 07 Dec 2026 14:14:27 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="bb00bf290b">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · Voice AI</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOdlNSTUo4aDJ4cVJNLVM2ZHZPWnNyOUlkdGo4TjlFQmZFRU4tdXRSZTl3V0VMNFR3bzBmRUtibFpMdkRNZ2M1dlZGd2ZrY3M3bnF5VkJBXzNOTjNQS3lJZGpsRHBOckd5TFctMVBSUGRvYVlfMUgtZzJNSF94VXBUS3U3aFpvdzhUUW8zYk9fbnRqd2tsclpIOE93?oc=5" target="_blank" rel="noopener noreferrer">AI agent orchestration gets a voice with IBM and ElevenLabsVoice brings AI agent orchestration closer to customers - SiliconANGLE</a>
+                    </h3>
+                    <p class="ai-sum">IBM與ElevenLabs合作將語音能力整合進AI agent調度平台，讓企業能透過語音介面直接操控與協調多個AI代理。此舉降低了AI客服與語音代理的部署門檻，推動Voice AI從單點問答走向可編排的多代理協作，對AI客服產業的互動體驗與自動化深度具指標性意義。</p>
+                    <div class="pub">Thu, 03 Dec 2026 20:51:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="3665ea81a0">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · Voice Bot AI</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdkZESWYwVEJoZGV5bUhZVnNuMGV0bXVWTDhsM250ZjVMaVJnS1d6dUtPSUFiYWRqTUlDLURTRUI5WVpjdzhGZndBSHVMYlBibHVYYUdJemJjc3JFbFFEX0lTaXdjNDBhZGJKaG5sWnJEUUoyOUdzSm15Ti1IdlJjaFJYSnM3S3hTWXBDcEY3ODV0VlVYQnNySk1QUzJVbUhKYlNlMzZ0bWtrYmpGdHpSWVNsT2JVUnVvMHNEV2ZocXMzVGpVSkN0LTh4TlFOcm0xdkI5cQ?oc=5" target="_blank" rel="noopener noreferrer">SuperDial revamps its healthcare voice agent platform to stop AI bots wasting time calling each other - SiliconANGLE</a>
+                    </h3>
+                    <p class="ai-sum">SuperDial 改造其醫療語音代理平台，以防止 AI 機器人互相通話、浪費時間與資源。此舉突顯 Voice AI 與 AI 客服產業需正視「AI 對 AI」通話氾濫問題，推動更智慧的防護與路由機制，對 AI Agent 規模化部署的可持續性具重要意義。</p>
+                    <div class="pub">Tue, 17 Nov 2026 08:00:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="964bca1906">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · Voice Bot AI</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxOb3BBUmxpTnExeWVwY3duNUhIREtsY0NvbHRuaHlsQlh1R3FQeUpMek9Oc3ByRDFJVVRpUWZXMVIwZGt3TVhZcVF0V3hOWHI1Nk1fNTNfWDZEWXdnZTdoM2ZOV1E0WWxZVWlzUlg4c3lFU2JLY0x1cTNXYzNoU1VZRNIBlAFBVV95cUxPNHJpcDdkZUdxTmd3MkRONXQxeGk2bXZSM2NWaHZTNVBfUVBzMmxHV1ZuS3d2MnBZVWY5U3lKMi1fNnRNdlFlRUw1bUN2WTRRejgwNUtmR09zUUh2UWo0Nm43dkhKVG03UkhDTnROc3J1UjJTXzZpYWFsVDJLdDBCRU1IN01lZ2NsVHNTNTVETE4wVWpS?oc=5" target="_blank" rel="noopener noreferrer">Shinhan Bank expands AI voice bot guidance for retirement plans - Chosunbiz</a>
+                    </h3>
+                    <p class="ai-sum">新韓銀行擴大以AI語音機器人提供退休金規劃指引，顯示金融業正將Voice AI從單純客服延伸至複雜的理財諮詢場景。此舉突顯AI Agent在高度監管產業中處理敏感資訊與多步驟流程的可行性，對AI客服產業具示範意義，推動語音代理邁向專業化、合規化的高價值應用。</p>
+                    <div class="pub">Wed, 02 Dec 2026 05:26:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="a09d171391">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · Voice Bot AI</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjUtVlpZcXl6OVFEdVdMcFNSOHpwYmIxU3Z2WUUwZV9GenFwRGg0UDVsM0djNGdKamJBZXEzelRoa3lDMDFYSnpWRFFYR2U3WHZmZFp1SVFpcnpUTGdiZ0JGbmZ6bVJvZzdzc1ZCNXd4YkpERERsZV9MOElOSHA5MlRQVXNmLU51MFl0eC1FZ0gzZVRfQ3JRT0ZEQzlneTFlRVNHUTVNaFhBdzRkM3hzMjN5VmNZd2c0?oc=5" target="_blank" rel="noopener noreferrer">Voice-Activated AI Agent with Amazon Connect Customer and Amazon Bedrock - Amazon Web Services (AWS)</a>
+                    </h3>
+                    <p class="ai-sum">AWS 推出結合 Amazon Connect Customer 與 Amazon Bedrock 的語音 AI Agent 方案，讓企業可快速建置具備生成式 AI 能力的語音客服代理。此舉降低 Voice AI 與 AI 客服的開發門檻，加速 AI Agent 在客服場景的落地與規模化應用。</p>
+                    <div class="pub">Wed, 30 Sep 2026 07:00:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="3fb4209ae8">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · Voice Bot AI</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxOcWdzT19uSlRTRnRYYVVkYWJaTTlHVmJKQjgzeG00T2RIZXNQc3F5SDlKOEJMRUJGYThtVUoxUDg5c3ZQTXg2aURwSTRvbG5FcGpHYnBkaWZGNGJPSlJQSktGYWoyRUhZOUh2dHJSLWRFMGc2M1YzaDNBdnRyRUZzUzhaY3pmU2NnZUdUM1VCUGZsZGNsdHpabG4xcTgyclNsbEpTTDc0YmVkdk1vN2F3SzNVaTNCYW9vYVFEMUNyNA?oc=5" target="_blank" rel="noopener noreferrer">Denver City Council rejects plan for 311 AI voice bot - 9News</a>
+                    </h3>
+                    <p class="ai-sum">丹佛市議會否決311市政熱線導入AI語音機器人的計畫，顯示公部門部署Voice AI仍面臨信任與治理門檻。此案例對AI客服與AI Agent產業具警示意義：技術可行性不等於政策可行性，供應商需更重視透明度、問責與公民溝通，否則將拖慢公共服務自動化的採用步伐。</p>
+                    <div class="pub">Wed, 14 Oct 2026 07:00:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="c0c4277d97">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · Voice Bot AI</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kYUthNm4wZWM1cjB4Slpka1I1b2tkTEliamVJell4bGVUay01dEJSSm5WSzRwaExJZ3Nsb19vd2VnSl9mVElMMUZzSUkya3ZGWk40ZjVCY0Y?oc=5" target="_blank" rel="noopener noreferrer">South Korean Shinhan Bank Expands AI Voice Bot Service for Retirement Pension Customers - 파이낸셜뉴스</a>
+                    </h3>
+                    <p class="ai-sum">韓國新韓銀行將AI語音機器人服務擴展至退休年金客戶，顯示金融業對Voice AI在高齡與退休客群中的應用日益重視。此舉突顯AI客服在複雜金融產品諮詢上的可行性，對Voice AI與AI Agent產業具有標竿示範意義。</p>
+                    <div class="pub">Wed, 02 Dec 2026 07:53:32 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="f3a2163b79">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · Voice Bot AI</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTFByU2o5OU5YQmJuTEtuU3A0aldMS0k0RERiZXY2VGJ4by1GSG83bEZkRHNQcW5aQ0t6RjdfSThpRWk3RGJfYWZoOXVGU3RlVFpLdEtEcHM5UWdDU0dEUUxBNkRiSDc2bmQzbnZLRUkxeWQ2YW5hN3FMdnd6TXNYZw?oc=5" target="_blank" rel="noopener noreferrer">I Built a Voice Bot for Customer Calls - Practical Ecommerce</a>
+                    </h3>
+                    <p class="ai-sum">作者親手打造客服語音機器人的實測經驗，顯示Voice AI已能以低成本實際部署於客戶來電場景。這對AI客服與AI Agent產業具有指標意義，證明語音自動化已從概念走向可落地的商業應用。</p>
+                    <div class="pub">Fri, 30 Oct 2026 07:00:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="b2f20d6485">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI Agent customer service</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNV3dRSF9MR3lrQThPdVA2bjhwdzRGc0NnX2lvaXBaSm9GNVpMd2lXLUpnZG5SUU9ZZzFpS21waWxJSC1vREZ4NTNhTW02TU9idUJ4SlRfTzluOGszRElwYzlETFE4X3B1Sy1Ea0xNc2NCcFBZSmdWRHljdmx2V1BiZGo3b05mSHBaaDJrVjZ3aGxQZHVnc3pnZ3p3?oc=5" target="_blank" rel="noopener noreferrer">TWT Chat Introduces AI-Powered Customer Support to Simplify Customer Service - Yahoo Finance</a>
+                    </h3>
+                    <p class="ai-sum">TWT Chat 推出 AI 驅動客服方案，旨在簡化並自動化客戶服務流程。此舉反映 AI 客服與 Voice AI／AI Agent 正加速商用化，推動企業以更低成本提供即時、可規模化的支援，並加劇客服產業的智慧化競爭。</p>
+                    <div class="pub">Thu, 03 Dec 2026 10:42:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="2d6c1e7c5b">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI Agent customer service</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1lN0gxYVdlV2dTWXprdFhCZ1FUMzFhV00wNi15bGpVMXFKRUZhZVA0SVBrcURuV2QxR28zVUZTTjR5RF96bkRQMDRTanI1TTVPTTV2S2NDQk5nQkRPbC0ta2lIWS1GLXBMMlBzRmpSdEU?oc=5" target="_blank" rel="noopener noreferrer">What personal AI agents mean for your contact center - Zoom</a>
+                    </h3>
+                    <p class="ai-sum">Zoom指出個人AI代理將重塑客服中心運作，從被動回應轉向主動協助，並與真人客服協作提升效率。這對Voice AI與AI客服產業意味著需整合代理式AI架構，強化多模態互動與自動化流程，以因應新一波服務模式變革。</p>
+                    <div class="pub">Sat, 05 Dec 2026 01:46:39 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="23e16acb47">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI Agent customer service</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxOT2t4LWhyRmZMWXZnN0RxTDJSSlgwLS1fVjlPdVhyUk5kdDZBQjlkc016VDVjcXFnZTBXMG4wZWtxZjBOYTFseDBWbF9DYlBWN2tnQ3QxRVpRRUlGcjdDYl92UGdnX3B2aWNPZDhfRzVMTDR4bV9OYjFsd2J1ajNwSmFQZy1jZVBwZ0hVRVRqMEgwZjVZT0JhM2owTXVfdVVtU1lyTW9OcjNiY0Yybks1bXlUMUNOT09lak42TGxTdllFTXJUMUYtZmlpcWTSAcwBQVVfeXFMT0pCQVM0aGZTVEwyVC1tOHVDMFN1OFlWTUpId0FqaHhGZTNhUGh4aVZ4MGw4dUdMMTR6T2FaMGRqeVpaRF9BZGhGX3NUTTNscWF3LWNHZ1RrVnpaeFExTklVRmw2RkQyWWRPX3VjUkRQa3lWSTlYMGl5QVdfUGxZN1FHVTBsWVhUa1VoSHRBSVpDanBmalNFcUFhVk0tNEpfY0xyWTZOZEFBbWNxcDlNdmVnamh4VmdoajNOc1llUzYtUV9Lc0tyNFg4eEl3?oc=5" target="_blank" rel="noopener noreferrer">How AI assistants are driving up stress for South Korean call centre workers - South China Morning Post</a>
+                    </h3>
+                    <p class="ai-sum">南韓客服中心導入AI助理後，員工面臨監控加劇與績效壓力上升，出現焦慮與職業倦怠。此案例凸顯Voice AI與AI Agent若忽略人機協作設計與勞工福祉，將對AI客服產業的可持續性與社會信任造成負面衝擊。</p>
+                    <div class="pub">Mon, 07 Dec 2026 09:01:06 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="412c7d09bc">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI contact center</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUE1OZ09Bdm1YNU1hV042REpKXzZNZ1VvMGVDbU5jOF9mSTZfYTNBTnZWenNRM01BVDNkbUpIazgyNnNITGlmQTFmaW5iLWRYWlJ2S0NvV0FTQlN0b2FrZTgwTmxHR081bUdFRUI4Z1IyMzNYLXI3MkNoNjNJVXBlZnNldkVRTVVNTnVCQWJwakx4NXV5WkJ3eW5wN1BGaE1zQ2g2WWV0SXlKMmxhN3g2cTZWbTFWcEZ1S0I5eW5sNDBVaFVDZGxab2lQSzUzR3AxVnJwMlQ5cV80UnQyS3JoeVY3OWptcnR1c2p4dTBaTTlKTTRQ?oc=5" target="_blank" rel="noopener noreferrer">Bright Pattern AI-First Contact Center Platform Selected by Moore RMG to Power Donor Contact Center Operations - AiThority</a>
+                    </h3>
+                    <p class="ai-sum">Bright Pattern以AI優先的客服中心平台獲Moore RMG採用，用於支援捐款人聯絡中心營運，顯示AI客服平台在非營利募款領域的落地應用持續擴大。此案例突顯AI Agent與Voice AI正從一般企業客服延伸至捐款人關係管理場景，強化自動化互動與營運效率的產業趨勢。</p>
+                    <div class="pub">Mon, 07 Dec 2026 09:45:45 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="46c7d2fced">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI contact center</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxQczdWUGU1RkVvU3d1S1d2dVBuODhuZzdUSW4tbXZjZ0pjbmt0VndiTU8zV213UnFDOTFJTlUwZXpHeEtPTG5XdEN6UmxsNjdCOTNBczhNNGJzeko2OHBDSjdPU1U2ZG9od0hNMFFJdUd3Ty1uWE5fbFJQNENxU2pSUU16WnRpWE9zYlVoTHA2bkFVRWhiRmdsQURLSQ?oc=5" target="_blank" rel="noopener noreferrer">IRS inks contract to acquire Google Contact Center AI Support Services - OrangeSlices AI</a>
+                    </h3>
+                    <p class="ai-sum">美國國稅局與Google簽約採用Contact Center AI服務，顯示政府大型機構對AI客服解決方案的採用意願提升。此案為Voice AI與AI Agent產業樹立公部門標竿案例，有助加速AI客服在高度監管領域的商業化落地。</p>
+                    <div class="pub">Fri, 04 Dec 2026 22:26:06 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="e8054d7dee">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI contact center</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQZlpReURLRUx3QThRWDVDVU9DNWJQbmlOMEhGRW9ySVBZWlFXdU4yRmZHamlPanlVeGl3WWc0bTZQdXFmdEpnTnJuNWxiQ1FWZVFPbnY5RS1pTURYZDRYVktveTAzM1RKT1U5VHF6YllGaXl1Mks1YlRuaTdrczcxVnVqQXpPd19mN0hvWkV2d29IUHdkQW1IanRaQ0ZYd0hPWF9acWFjQmktX2xvd09sSXpldw?oc=5" target="_blank" rel="noopener noreferrer">Best AI contact center platforms for high-volume support in 2026 - TMCnet</a>
+                    </h3>
+                    <p class="ai-sum">該文評選2026年高流量客服場景的最佳AI聯絡中心平台，顯示AI客服已從輔助工具升級為支撐大規模服務的核心基礎設施。這對Voice AI與AI Agent產業意味著語音互動、自動化分流與多通路整合將成為平台差異化關鍵，並加速企業以AI Agent取代傳統人力客服的採用曲線。</p>
+                    <div class="pub">Wed, 02 Dec 2026 21:03:37 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="8aee227de3">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI contact center</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMigAJBVV95cUxNSmlmR1QwZzhzNkZfaWZwYWJQMTQ1QXVrZ2xhN0Iya2NsemxpeG1jdlBQRzNMMmJNTFoyTW5oTUZzWHlZa1dEM3ZyUkh2ME12eXZqQ3dMRTZNQWRzTXlYSy0tSUcwOGtmcUI4dHctMnJ5QkhkYWJKVGxtMnhwejlZTG9reWxKRUtTbkpRc2tWS2NDZ21EZHlvNGx2LWQ2M2d6ODZoOE1wRWlBZ19RTWhROGxRV0lWZzlqdG11dlVDQlk5TmZxXzNMMkJJcmVsOTYwd3VtV3BrcjdoLWIxeHhvbTdiLU9IVjQ3YUtPc0VWZlZ4N005YnIxMkNBNzVFRVdf?oc=5" target="_blank" rel="noopener noreferrer">Microsoft Contact Center Intelligence now generally available: Transform customer interactions - Microsoft</a>
+                    </h3>
+                    <p class="ai-sum">微軟 Contact Center Intelligence 正式全面開放，代表其語音與對話式 AI 能力正式進入企業客服主流部署階段。這將加速 AI 客服從概念驗證走向規模化落地，並推動 Voice AI 與 AI Agent 在聯絡中心場景的標準化與商業化競爭。</p>
+                    <div class="pub">Wed, 18 Nov 2026 08:00:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="dab142690a">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI contact center</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2NLTXVuUnoyOWNHWVBWOTY1TmVYZVN4bFNmUnFvM3JqODBhc1Mwb1o2bDlFdXZ5RGNqei1vVlNJcnk5SDdNV1ZjVUlmWGtZTFlRaE83YUo5dGQ1YjluNHpjc2N3emRhcFpkdjB4TjdhblJwTzh1YjJsY05GTDFkVTJGdFFfYkkyanY2dDhYQ05XVjF3S0lIb2t3Wm5KUHNs?oc=5" target="_blank" rel="noopener noreferrer">Why AI demands a new contact center operating model - CX Network</a>
+                    </h3>
+                    <p class="ai-sum">文章指出AI正迫使客服中心捨棄舊有營運模式，轉向以AI Agent與自動化為核心的新架構。這對Voice AI與AI客服產業意味著需重新設計人機協作流程與績效指標，並將AI視為營運骨幹而非輔助工具，才能規模化創造價值。</p>
+                    <div class="pub">Thu, 03 Dec 2026 00:00:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="87b0530810">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI contact center</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3ZiRGhDU2hwUUNjMzRDOHJSbGNaNE8xanoxYjlhMXNQaXNJNUpWLWs1UzZwQUhJX2hpTEMycklrT1VpUk1CSFI0NTdOaXJEeV9vR1J4WGRCX3FhWDNiOTd3dXNaenozUzdPd1ZTWG5ING9YTy11RGUzVjBXYXlYbTNlSUcyZVNxNVpvMG9YZTFWdUhLOGpaS1MyYTBlX3lwbjJxV1lTaUZQWnZhZlh4ZWF6cV90dnFBWTY0aFpKQ1U?oc=5" target="_blank" rel="noopener noreferrer">Agentic CCaaS: The new category for contact center platforms, and why it matters - Amazon Web Services (AWS)</a>
+                    </h3>
+                    <p class="ai-sum">AWS 提出「Agentic CCaaS」新類別，將 AI Agent 深度整合至客服中心平台，推動從傳統客服系統邁向自主決策的智慧化架構。此舉對 Voice AI 與 AI 客服產業具指標意義，意味著 AI Agent 將成為客服平台的核心能力，加速產業從輔助工具轉型為自主運作的服務模式。</p>
+                    <div class="pub">Mon, 30 Nov 2026 20:51:11 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="b949e00e21">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · conversational AI</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQVRucGZpSFg4aUVuSWp5eDhvVERPeTk4eTlpTWlGQkcwcFJtaVJ3VE1YNEJKZlJmM1BLZUpBemRoRDhTWmlpTEZDZ00zTWRPZUhGaXBvQ1dieXg1Y0FxTGJINFdnQTlQWmxGeTJvQkZGaF9OVDBfa3hvMFp1c1ZYYi01SGhKZVlscmNFX2xmTXVPSEkxcWxHLXljeHlDLWQyQk5WQXBYalhmcDJZNVE4ckp0elhIb2l2MkJ6bm9LUHRJQ0FGeUJydHZNM0VNQm91MmNBeTVmS1Y?oc=5" target="_blank" rel="noopener noreferrer">Conversational AI: Turning waiting time into workup time - Mayo Clinic</a>
+                    </h3>
+                    <p class="ai-sum">Mayo Clinic 將對話式 AI 用於看診前的病史蒐集，把病患原本的等待時間轉化為有價值的「workup time」，提升臨床效率。此案例顯示 Voice AI / AI Agent 能在高風險的醫療場域中承擔結構化問診與資訊收集任務，為 AI 客服產業樹立可信度與流程整合的標竿。這也意味著語音 AI 的價值正從單純應答，升級為能嵌入專業工作流程、實質創造產能的關鍵基礎設施。</p>
+                    <div class="pub">Fri, 04 Dec 2026 09:11:34 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="ebfc3fb368">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI call center automation</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNOTJIQnFYUlRNQmhNc2NfNW43bHNEVzFYNC1VNktHUzd5WHdCUW0zRkdkTUVBcEZRWm5EWEwtQkV5WW9CbWdlWDVSdkh3eHRPSnRWeEtNckFxRUJUYy1iUnVtd1EwM1B5SlZId3EzN0hfLUV0R1ZISUpMRHBSZWUzOWJDd01xZDJiV2JJd3BFRFZjUQ?oc=5" target="_blank" rel="noopener noreferrer">Automation Anywhere closes Boost.ai deal to add customer service AI - Outsource Accelerator</a>
+                    </h3>
+                    <p class="ai-sum">Automation Anywhere 收購 Boost.ai，將對話式 AI 能力整合進其自動化平台，強化 AI 客服與 AI Agent 的布局。此舉顯示 RPA 與對話式 AI 加速融合，推動企業客服自動化朝向端到端的智慧代理發展，對 AI 客服產業競爭格局具指標意義。</p>
+                    <div class="pub">Fri, 04 Dec 2026 01:00:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="a1af4507eb">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI call center automation</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQQUpUcElkZEdpWWV5OFJ5UG8zOUhkM3lrYzBDU0t6bHV2a3I1MHVTMVNHa3RoeDF1RXExYWFqNGtJOUFQbG0zaXZGNWJJV2JleEtNS1FhYUdlbWV5RW40SWNxVzR6QzRnUnBKVXlndGJ0Yy1lLVBTc0VsSFU1bWRhYQ?oc=5" target="_blank" rel="noopener noreferrer">Richpanel helps companies automate 50% of support in 30 days - OpenAI</a>
+                    </h3>
+                    <p class="ai-sum">Richpanel 透過 OpenAI 技術讓企業在30天內自動化50%的客服工作量，顯示 AI Agent 能快速且大規模地落地於客服場景。這對 AI 客服產業意味著導入門檻與時程大幅降低，語音 AI 與 AI Agent 供應商可借此證明可量化的 ROI，加速企業採用。</p>
+                    <div class="pub">Mon, 23 Nov 2026 08:00:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="9b894b1e32">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI call center automation</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE14emw0UGZFbHpUT0VDR1FWTUd3VDRFaFRCWXFNRVNBOFFQdm5sRDBCSFlzZUREdXJZYUhkWEtubkNvemlPQkhsLWRCa1RBZXhMWW1vWUViVnB1ak5EMVZFVE5abEhyeGUwc0xPenQxcUZkSTA?oc=5" target="_blank" rel="noopener noreferrer">Best Supporting Agent: Why Agentic AI in the Contact Centre Still Needs a Human Lead - Unite.AI</a>
+                    </h3>
+                    <p class="ai-sum">文章指出，儘管Agentic AI能大幅提升客服中心的自動化與效率，但在複雜或高風險情境下仍需人類專員主導與監督。這意味著Voice AI與AI客服產業應朝「人機協作」模式發展，而非追求完全取代人力，AI Agent的價值在於輔助而非主導。</p>
+                    <div class="pub">Fri, 20 Nov 2026 08:00:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="7e6285a06b">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI call center automation</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNUXBqZHB6MUs1STBRVUdCdzBSU2RqSDNEMlJUYXVWZ0VYS3ZNeS1YYktkSXo5TUVNYzhnc3N1YWt2Tjdmam55LWlFMVFUMXBnc1JtV2gyZGN2dmstLU9sRmVRRFFxMlZBbGlmRnZnY3N6RE5GV29QRkJ5OUwyRmdPaGc0YWV0NWZoWjhwdHBKcTJPbHNKYWFBR0UwaHhuYWYwck9YZWRB?oc=5" target="_blank" rel="noopener noreferrer">How a Teams-Native AI Receptionist Makes Automation Feel More Human - CX Today</a>
+                    </h3>
+                    <p class="ai-sum">Teams原生AI接待員將語音自動化無縫嵌入企業日常協作流程，讓AI客服互動更自然、更接近真人體驗。此模式降低導入門檻並提升採用率，對Voice AI與AI Agent產業意味著辦公通訊平台正成為AI客服落地的重要通路。</p>
+                    <div class="pub">Tue, 10 Nov 2026 08:00:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="9feed23bb1">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI call center automation</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPZENyZ0RfRjF4bjVfTTNmR1RpYVhYUFRoTlNNcGhwSEVHUkJFazl4ampmZTE1dDJXekVuX2Z3cUUwNEhrdE9udGluRlJIWGtsWGdEMzdxV2ZtWDVFSkVrYk9jb2FWck1nbHdrN2ZGY2FGWDNIUEY4TVBnN0poOFVHMl9CbVpLaThVYUdidA?oc=5" target="_blank" rel="noopener noreferrer">When should contact center AI make the call? - No Jitter</a>
+                    </h3>
+                    <p class="ai-sum">文章探討客服中心AI應在何時主動介入通話，強調AI與真人客服的分工時機設計，而非全面取代。這對Voice AI與AI Agent產業意味著價值關鍵在於「判斷何時接手」的決策邏輯與流程整合能力，而非單純語音辨識或生成品質。對AI客服業者而言，能否明確界定AI自主處理與轉真人客服的界線，將直接影響客戶信任與部署成效。</p>
+                    <div class="pub">Wed, 23 Sep 2026 07:00:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="3ac7c3ae52">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI unified communications</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOelI3YXNUOGctbzVNSHBuT2lFY0pZT0c1SHFmQWpULVp3ekI3ckZPNmdwejJXN2h4ZzNTYUtvVHV5VUI3ekJUSFFsOGJLMkpQa2RUd2o1bGM0aFIwQW9CM2V3VENZVmxlVEl5M2g2V3hOUEV6TVB6T0M4N3UtcEhlaHZvbTVuNjh2SS1N?oc=5" target="_blank" rel="noopener noreferrer">Giacom launches AI-enabled UC platform - Comms Business</a>
+                    </h3>
+                    <p class="ai-sum">Giacom 推出整合 AI 的統一通訊（UC）平台，顯示 AI 正加速融入企業通訊與協作工具，推動 Voice AI 與 AI Agent 從單點功能走向平台化整合。此舉對 AI 客服產業意味著通路商與託管服務商將更積極嵌入語音 AI 能力，加劇市場競爭並降低企業導入門檻。</p>
+                    <div class="pub">Mon, 07 Dec 2026 10:39:26 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="5c6c35b3b0">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI unified communications</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxNQjNoSUNjMzdxWFlHZ0lEeFZpaHg3UHpTSWhiaUx0bEJVNWVONUdycFpLM3o2aXNRR21ZckQwNjFUaTNTRnZPaXdldTFGYV9rczhUR3NLVmZNbzUwZ1R0d1lXMU5VSUw2Zmh3cWF4bGpjZ3I4aV9QRzItNXc0ai02Qw?oc=5" target="_blank" rel="noopener noreferrer">Zoom Contact Center recognized as a Niche Player in the 2026 Gartner® Magic Quadrant™ for CCaaS - Zoom</a>
+                    </h3>
+                    <p class="ai-sum">Zoom Contact Center獲Gartner 2026年CCaaS魔力象限評為利基型玩家，顯示其在AI客服與雲端聯絡中心市場的能見度提升。此認可有助Zoom強化Voice AI與AI Agent整合布局，並在競爭激烈的CCaaS市場中建立差異化定位。</p>
+                    <div class="pub">Fri, 23 Oct 2026 07:00:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="e762a029cf">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI unified communications</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxQQkZYNlpZdUpXZGlMQi05VTZ4VWlEajBHa29CSWpYSzN1cmI4M1FKY21lQ1ltbkppOHhFNXh3MjZTUi1fVnNmZ0RsLU4yU1hwY2dKMVJjcTdnMGQ4b3B4a2wxLUxRWGZwN0FwdTBrRlhUVEdOdFdNN3pwbDc3bjdTV3UtWC1FbmxYWTBNc3N2UUpqZGs1YlI3OUJRR01maWFrd1pKSUdoemo4c3lHSTlkcVRrblF5Q0J6UUw4TjgxT3Voa2ZtalNKMkY4Qm5zUQ?oc=5" target="_blank" rel="noopener noreferrer">SkySwitch launches native AI agent, bringing enterprise AI communications to every white-label partner - ChannelE2E</a>
+                    </h3>
+                    <p class="ai-sum">SkySwitch推出原生AI代理，讓所有白標合作夥伴無需自行開發即可向企業客戶提供AI通訊服務，降低AI客服與語音代理的導入門檻。此舉有助加速Voice AI與AI Agent在白標通路市場的普及，強化AI客服產業的分銷生態與競爭。</p>
+                    <div class="pub">Wed, 02 Sep 2026 07:00:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="b64e5036c8">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · AI unified communications</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPbTdWUGlxUGZhT1A5OTdGUkZBTUxSNnl5UTZ0NlRHRllnU1cwbzl6ZncyeEFCQklNUVA2R2ZfNF9KNlVTOUlrc2lCa0h1ZjRCbW9iWC1Hc1pSVlFzQkVxSzFTckoydUt3azZ1RWdjMHRKLXdyaEFZMnVkMmZqYURUZmpLRE5aUUxnc0x5ZG5ERHJZV2RIN1Fr0gGcAUFVX3lxTE1qMkR0T1pkNVY2eE9ielg5Nk1QM2RGX01pVjBycmk4X2FrV3k1U1FyZkZQWWtiYjVyUzNubEZieFRZMTJWUkp2bHdJVUh1RW1RUFpKcW94bXl1ZFFmU2xod2RfZ0NLVFJYRGxQaG5HdlBBczNzbzdwRFpEOFFiRWVuNUVrVm5BdS1jN201SmtnUzRjZi1na1NlYTlpMg?oc=5" target="_blank" rel="noopener noreferrer">Microsoft Certifies Heedify AI Voice Agent for Teams - Telecom Reseller / Technology Reseller News</a>
+                    </h3>
+                    <p class="ai-sum">微軟認證 Heedify AI 語音代理支援 Teams，象徵主流協作平台對第三方 Voice AI 的正式接納，有助加速 AI 客服與語音代理在企業通訊場景的商用落地。此舉也為 AI Agent 產業樹立互通與合規標竿，推動語音 AI 從單點工具走向平台級整合。</p>
+                    <div class="pub">Wed, 18 Nov 2026 08:00:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+        <div class="card" data-id="ab494d1670">
+            <div class="card-header">
+                <div class="card-body">
+                    <div class="meta">Google News · large language model voice</div>
+                    <h3>
+                        <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcjZQV1ZuQ3g4Y0Y3TVNqdURsZUVlYVk1TXh4bV9GRGFtcmtPNTJRdDRrNHJEc1A0WkczVUZPVmJWVnlqVFpEcnRGRlVGbWJGMDMtNEN2TVJod1RQVUpNdl93Slh1dVFfTG4yQTdKdnYyMGxmYk5GOU5rOHRTWk5vRGFVa2pLUXFKMlpGMjl6dG5ZMjA1b3NaYzZSaElIaDNqTThfa3gzd2ItSkYzX001NWFwSEdRdnRDTUw1QW5BWmVFYUVzdjNZSENibjhJeUpSUXdCdTQwZ3dfeXI1cEtvSUlTUmVoUQ?oc=5" target="_blank" rel="noopener noreferrer">Twilio intros voice AI capabilities to support deployment of AI-powered voice agents over telephone networks - Telecompaper</a>
+                    </h3>
+                    <p class="ai-sum">Twilio推出語音AI功能，讓企業可在電話網路上部署AI語音代理，簡化語音AI的建置與規模化。此舉降低AI客服與語音代理的門檻，強化電話通路的自動化，對Voice AI與AI客服產業的商用落地具推動作用。</p>
+                    <div class="pub">Sun, 22 Nov 2026 08:00:00 GMT</div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn-star" title="加入最愛"
+                            onclick="toggleFav(this)">☆</button>
+                    <button class="btn-note-toggle" title="開啟筆記"
+                            onclick="toggleNote(this)">📝<span class="note-badge" style="display:none">✎</span></button>
+                </div>
+            </div>
+            <div class="note-area">
+                <div class="note-label">✏️ 我的筆記</div>
+                <textarea class="note-text"
+                          placeholder="輸入你的想法、摘要或備註..."
+                          oninput="onNoteChange(this)"></textarea>
+            </div>
+        </div>
+    </div>
+    
+<script>
+const DB_URL   = "https://ai-digest-ef680-default-rtdb.asia-southeast1.firebasedatabase.app";
+const USER_KEY = "88dd5d05-e33d-46e0-b998-97b3ef3352cd";
+const DATA_URL = DB_URL
+    ? `${DB_URL}/users/${USER_KEY}.json`
+    : null;
+
+let state = { favorites: {}, notes: {} };
+let saveTimer = null;
+
+/* ── Firebase / localStorage I/O ── */
+async function loadData() {
+    setStatus('loading');
+    if (DATA_URL) {
+        try {
+            const res = await fetch(DATA_URL);
+            if (res.ok) {
+                const data = await res.json();
+                if (data) state = { favorites: {}, notes: {}, ...data };
+            }
+            setStatus('synced');
+        } catch(e) {
+            loadLocal();
+            setStatus('offline');
+        }
+    } else {
+        loadLocal();
+        setStatus('local');
+    }
+    applyToUI();
+}
+
+function loadLocal() {
+    try {
+        const raw = localStorage.getItem('digest_data');
+        if (raw) state = JSON.parse(raw);
+    } catch(e) {}
+}
+
+async function saveToCloud() {
+    setStatus('saving');
+    localStorage.setItem('digest_data', JSON.stringify(state));
+    if (!DATA_URL) { setStatus('local'); return; }
+    try {
+        await fetch(DATA_URL, {
+            method: 'PUT',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(state)
+        });
+        setStatus('synced');
+    } catch(e) {
+        setStatus('offline');
+    }
+}
+
+function scheduleSync() {
+    clearTimeout(saveTimer);
+    setStatus('pending');
+    saveTimer = setTimeout(saveToCloud, 1200);
+}
+
+/* ── UI apply ── */
+function applyToUI() {
+    document.querySelectorAll('.card').forEach(card => {
+        const id = card.dataset.id;
+        const starBtn  = card.querySelector('.btn-star');
+        const noteArea = card.querySelector('.note-area');
+        const noteText = card.querySelector('.note-text');
+        const noteBadge = card.querySelector('.note-badge');
+
+        if (state.favorites[id]) {
+            card.classList.add('is-fav');
+            starBtn.textContent = '⭐';
+            starBtn.title = '取消最愛';
+        } else {
+            card.classList.remove('is-fav');
+            starBtn.textContent = '☆';
+            starBtn.title = '加入最愛';
+        }
+
+        const note = state.notes[id] || '';
+        noteText.value = note;
+        noteBadge.style.display = note ? 'inline' : 'none';
+    });
+    updateFavCount();
+    applyFilter();
+}
+
+/* ── Favorites ── */
+function toggleFav(btn) {
+    const card = btn.closest('.card');
+    const id   = card.dataset.id;
+    if (state.favorites[id]) {
+        delete state.favorites[id];
+        card.classList.remove('is-fav');
+        btn.textContent = '☆';
+        btn.title = '加入最愛';
+    } else {
+        state.favorites[id] = true;
+        card.classList.add('is-fav');
+        btn.textContent = '⭐';
+        btn.title = '取消最愛';
+    }
+    updateFavCount();
+    applyFilter();
+    scheduleSync();
+}
+
+function updateFavCount() {
+    const n = Object.keys(state.favorites).length;
+    const el = document.getElementById('fav-count');
+    if (el) el.textContent = n > 0 ? ` (${n})` : '';
+}
+
+/* ── Notes ── */
+function toggleNote(btn) {
+    const card     = btn.closest('.card');
+    const noteArea = card.querySelector('.note-area');
+    const isOpen   = noteArea.style.display !== 'none';
+    noteArea.style.display = isOpen ? 'none' : 'block';
+    if (!isOpen) card.querySelector('.note-text').focus();
+}
+
+function onNoteChange(textarea) {
+    const card  = textarea.closest('.card');
+    const id    = card.dataset.id;
+    const val   = textarea.value;
+    const badge = card.querySelector('.note-badge');
+    if (val.trim()) {
+        state.notes[id] = val;
+        badge.style.display = 'inline';
+    } else {
+        delete state.notes[id];
+        badge.style.display = 'none';
+    }
+    scheduleSync();
+}
+
+/* ── Filter ── */
+let currentFilter = 'all';
+function setFilter(f) {
+    currentFilter = f;
+    document.querySelectorAll('.filter-btn').forEach(b =>
+        b.classList.toggle('active', b.dataset.filter === f)
+    );
+    applyFilter();
+}
+
+function applyFilter() {
+    document.querySelectorAll('.card').forEach(card => {
+        if (currentFilter === 'fav') {
+            card.style.display = state.favorites[card.dataset.id] ? '' : 'none';
+        } else {
+            card.style.display = '';
+        }
+    });
+}
+
+/* ── Sync status badge ── */
+function setStatus(s) {
+    const el = document.getElementById('sync-status');
+    if (!el) return;
+    const MAP = {
+        loading: ['⟳ 載入中',   '#a78bfa'],
+        saving:  ['⟳ 儲存中',   '#f59e0b'],
+        synced:  ['✓ 已雲端同步', '#10b981'],
+        offline: ['✗ 離線模式',  '#ef4444'],
+        pending: ['● 待儲存',   '#6366f1'],
+        local:   ['◎ 本機儲存',  '#94a3b8'],
+    };
+    const [text, color] = MAP[s] || ['', '#aaa'];
+    el.textContent = text;
+    el.style.color  = color;
+}
+
+window.addEventListener('load', loadData);
+</script>
+
+</body>
+</html>
